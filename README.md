@@ -1,6 +1,6 @@
 I'm bobo 
 
-Slight intrest in programing very unactive here
+Slight intrest in programing very inactive here
 
 Experince in Python and JS
 
